@@ -29,7 +29,7 @@ My papers are named `<year>_<venue>_<short_title>.pdf`, supervised theses and pr
 | Year | Title | Venue |
 | --- | --- | --- |
 | 2026 | [XMimic and XSoma: Learning Humanoid Motion Tracking and Locomotion in Under a Minute](2026_xmimic_xsoma.pdf) | Humanoids 2026 Workshop on Frontiers in Robust Whole-Body Control: Methods, Systems, and Real-World Deployment |
-| 2026 | [Remember Where You Walk: An Energy Perspective on Spatial Memory for End-to-End Legged Robot Exploration](2026_humanoids_workshop_remember_where_you_walk.pdf) | Humanoids 2026 Workshop on Energy-Aware Robotics: Design, Control, and Co-Design for Humanoid, Legged and Wearable Systems |
+| 2026 | [Remember Where You Walk: Learning Spatial Memory for End-to-End Legged Robot Exploration](2026_humanoids_remember_where_you_walk.pdf) | Humanoids 2026 Workshop on Energy-Aware Robotics: Design, Control, and Co-Design for Humanoid, Legged and Wearable Systems |
 | 2026 | [Shape Your Body: Value Gradients for Multi-Embodiment Robot Design](2026_corl_shape_your_body.pdf) | Humanoids 2026 Workshop on Energy-Aware Robotics: Design, Control, and Co-Design for Humanoid, Legged and Wearable Systems |
 | 2026 | [STRIDE: Learning Humanoid Locomotion in Minutes with Acceleration-Based Rewards](2026_corl_workshop_stride.pdf) | CoRL 2026 Workshop on Roadmap to Sample-Efficient Real-World Reinforcement Learning |
 | 2026 | [CrossBFM: Distilling a Shared Latent Behavior Space Across Humanoid Embodiments](2026_crossbfm.pdf) | CoRL 2026 Workshop on The Action Gap: Large Generative Models Learn Rich Knowledge |
