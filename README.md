@@ -8,6 +8,7 @@ My papers are named `<year>_<venue>_<short_title>.pdf`, supervised theses and pr
 
 | Year | Title | Venue |
 | --- | --- | --- |
+| 2026 | [Forget-Me-Not: Long-horizon Visual Memory for Humanoid Control with Large-Scale Reinforcement Learning](2026_forget_me_not.pdf) | Submitted ([arXiv:2612.12774](https://arxiv.org/abs/2612.12774)) |
 | 2026 | [It Takes Two to Tangram: Multi-Agent Object Centric Reinforcement Learning for Assembly](2026_it_takes_two_to_tangram.pdf) | Submitted ([arXiv:2611.08814](https://arxiv.org/abs/2611.08814)) |
 | 2026 | [CrossBFM: Distilling a Shared Latent Behavior Space Across Humanoid Embodiments](2026_crossbfm.pdf) | Submitted ([arXiv:2609.38087](https://arxiv.org/abs/2609.38087)) |
 | 2026 | [ChronoSRL: Temporal Geometry for Self-Supervised Reinforcement Learning](2026_chronosrl.pdf) | Submitted ([arXiv:2609.36238](https://arxiv.org/abs/2609.36238)) |
@@ -27,6 +28,9 @@ My papers are named `<year>_<venue>_<short_title>.pdf`, supervised theses and pr
 
 | Year | Title | Venue |
 | --- | --- | --- |
+| 2026 | [XMimic and XSoma: Learning Humanoid Motion Tracking and Locomotion in Under a Minute](2026_xmimic_xsoma.pdf) | Humanoids 2026 Workshop on Frontiers in Robust Whole-Body Control: Methods, Systems, and Real-World Deployment |
+| 2026 | [Remember Where You Walk: An Energy Perspective on Spatial Memory for End-to-End Legged Robot Exploration](2026_humanoids_workshop_remember_where_you_walk.pdf) | Humanoids 2026 Workshop on Energy-Aware Robotics: Design, Control, and Co-Design for Humanoid, Legged and Wearable Systems |
+| 2026 | [Shape Your Body: Value Gradients for Multi-Embodiment Robot Design](2026_corl_shape_your_body.pdf) | Humanoids 2026 Workshop on Energy-Aware Robotics: Design, Control, and Co-Design for Humanoid, Legged and Wearable Systems |
 | 2026 | [STRIDE: Learning Humanoid Locomotion in Minutes with Acceleration-Based Rewards](2026_corl_workshop_stride.pdf) | CoRL 2026 Workshop on Roadmap to Sample-Efficient Real-World Reinforcement Learning |
 | 2026 | [CrossBFM: Distilling a Shared Latent Behavior Space Across Humanoid Embodiments](2026_crossbfm.pdf) | CoRL 2026 Workshop on The Action Gap: Large Generative Models Learn Rich Knowledge |
 | 2026 | [CrossBFM: Distilling a Shared Latent Behavior Space Across Humanoid Embodiments](2026_crossbfm.pdf) | CoRL 2026 Workshop on Pretrain to Adapt: What Makes a Pretrained Policy Adaptable? |
@@ -49,7 +53,6 @@ My papers are named `<year>_<venue>_<short_title>.pdf`, supervised theses and pr
 
 | Year | Title | Venue |
 | --- | --- | --- |
-| 2026 | [XMimic and XSoma: Learning Humanoid Motion Tracking and Locomotion in Under a Minute](2026_xmimic_xsoma.pdf) | – |
 | 2025 | [Survey on Physics Engines, Simulation Frameworks, and Benchmarks for Robot Learning](2025_survey_simulators_for_robot_learning.pdf) | – |
 | 2023 | [Intrinsically Motivated Agents for Goal Discovery in High Dimensional State Spaces](2023_master_thesis_intrinsically_motivated_agents.pdf) | Master Thesis |
 | 2022 | [Learning Backswing Kicks with Deep Reinforcement Learning](2022_robocup_fcp_learning_backswing_kicks.pdf) | RoboCup 2022 Soccer Simulation 3D, FCP |
